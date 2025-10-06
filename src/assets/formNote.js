@@ -8,7 +8,13 @@
  * 3. controlled element : one object in a state holding 
  * all the input fields value
  * 
- * 4. 
+ * 4. uncontrolled element : hook useRef() to create a 
+ * reference to the element access value by using 
+ * (nameRef.current.value)
  * 
+ *5. use costom hook to handle states and form submit
+ *and  error handling . example of js library 
+ *react-hook-form
+ *
  * 
  */
